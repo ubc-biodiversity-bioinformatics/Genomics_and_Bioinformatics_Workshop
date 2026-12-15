@@ -26,9 +26,6 @@
 [Link to case studies](https://docs.google.com/document/d/16PxJ3ZFpVD7mBbCpIjTPJAoxyBa_hgxV6-EfCtU-14o/edit?usp=sharing)
 
 
-[Link to case studies (ANSWER SHEET)](https://docs.google.com/document/d/1zSIetLRkT8vJA7ZHbJUTrL_vt7G8RAk-gRfoYoWsf1E/edit?usp=share_link)
-
-
 [Recording (1/2) on workshop slides](https://ubc.zoom.us/rec/share/qFHCsh0Mc1mhx9mg5mKASM2YYl0Q9kIbMZOfNLnMk3mdfJCPR9oH0Mss3Wjd1YEW.BetUXRj85wK2UQ7l) (Passcode: 2+3FE6ng)
 
 
